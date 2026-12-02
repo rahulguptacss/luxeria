@@ -1,0 +1,495 @@
+{
+  "siteName": "Luxeria Hotels & Resorts",
+  "common": {
+    "Header": {
+      "logo_text": "Luxeria Hotels & Resorts",
+      "logo": "/logo/logo.png",
+      "top_bar": {
+        "address": "123 Education Lane, New York, NY 10001",
+        "email": "info@xyz.com",
+        "email_href": "mailto:info@xyz.com",
+        "hours": "24/7 CONCIERGE & VALET CHECK-IN"
+      },
+      "links": [
+        {
+          "name": "Home",
+          "href": "#hero"
+        },
+        {
+          "name": "About Us",
+          "href": "#about"
+        },
+        {
+          "name": "Our Rooms",
+          "href": "#rooms"
+        },
+        {
+          "name": "Why Choose Us",
+          "href": "#why-choose-us"
+        },
+        {
+          "name": "Testimonials",
+          "href": "#testimonials"
+        },
+        {
+          "name": "FAQs",
+          "href": "#faq"
+        },
+        {
+          "name": "Contact Us",
+          "href": "#contact"
+        }
+      ],
+      "phone": "+100000000000",
+      "phone_href": "tel:+100000000000",
+      "cta_text": "BOOK STAY",
+      "cta_href": "#contact",
+      "mobile_menu_aria": "Toggle navigation menu",
+      "close_menu_aria": "Close navigation menu"
+    },
+    "Footer": {
+      "logo_text": "Luxeria Hotels & Resorts",
+      "logo": "/logo/logo.png",
+      "description": "Experience timeless coastal serenity, signature architectural suites, and bespoke five-star hospitality crafted for restorative stays.",
+      "banner": {
+        "eyebrow": "THE PRIVATE CONCIERGE",
+        "title": "Begin Your Coastal",
+        "title_highlight": "Sanctuary",
+        "whatsapp_text": "CONNECT ON WHATSAPP",
+        "whatsapp_href": "https://wa.me/100000000000",
+        "cta_text": "RESERVE YOUR STAY",
+        "cta_href": "#contact"
+      },
+      "quick_links_title": "Quick Links",
+      "contact_title": "Concierge Desk",
+      "address": "123 Education Lane, New York, NY 10001",
+      "phone": "+100000000000",
+      "phone_href": "tel:+100000000000",
+      "email": "info@xyz.com",
+      "email_href": "mailto:info@xyz.com",
+      "socials": [
+        {
+          "name": "Facebook",
+          "href": "https://www.facebook.com"
+        },
+        {
+          "name": "Instagram",
+          "href": "https://www.instagram.com"
+        },
+        {
+          "name": "Twitter",
+          "href": "https://x.com"
+        },
+        {
+          "name": "LinkedIn",
+          "href": "https://www.linkedin.com"
+        }
+      ],
+      "copyright": "Copyright © 2026. All rights reserved. Powered by Lestow"
+    },
+    "BackToTop": {
+      "aria_label": "Back to top"
+    }
+  },
+  "categories": {
+    "Hospitality": {
+      "templateComponents": {
+        "template-1": {
+          "pages": {
+            "home": {
+              "id": "home",
+              "name": "Home",
+              "metadata": {
+                "title": "Luxeria Hotels & Resorts | A Luxurious Stay Amidst Nature",
+                "description": "Experience refined comfort, world-class hospitality, and serene coastal sanctuaries at Luxeria Hotels & Resorts."
+              },
+              "components": [
+                {
+                  "component": "Hero",
+                  "id": "hero"
+                },
+                {
+                  "component": "About",
+                  "id": "about"
+                },
+                {
+                  "component": "Services",
+                  "id": "rooms"
+                },
+                {
+                  "component": "WhyChooseUs",
+                  "id": "why-choose-us"
+                },
+                {
+                  "component": "Testimonials",
+                  "id": "testimonials"
+                },
+                {
+                  "component": "Faq",
+                  "id": "faq"
+                },
+                {
+                  "component": "Contact",
+                  "id": "contact"
+                }
+              ]
+            }
+          },
+          "sections": {
+            "hero": {
+              "id": "hero",
+              "eyebrow": "FIVE-STAR COASTAL SANCTUARY",
+              "title_start": "Sanctuary of",
+              "title_highlight": "Timeless Luxury",
+              "description": "Experience oceanfront private villas, horizon infinity pools, and bespoke five-star hospitality crafted for serene coastal escapes.",
+              "background_image": "/img/hero-banner.webp",
+              "background_alt": "Luxeria coastal infinity pool deck overlooking turquoise horizon at sunrise",
+              "primary_cta_text": "EXPLORE SUITES",
+              "primary_cta_href": "#rooms",
+              "secondary_cta_text": "CONCIERGE INQUIRY",
+              "secondary_cta_href": "#contact",
+              "showcase_card": {
+                "image": "/img/hero-villa.webp",
+                "image_alt": "Illuminated twilight private resort villa with reflection pool",
+                "badge": "SIGNATURE VILLA",
+                "title": "Twilight Oceanfront Villa",
+                "price": "$690 / Night",
+                "rating": "4.9"
+              },
+              "metrics": [
+                {
+                  "value": "100+",
+                  "label": "Private Suites & Villas"
+                },
+                {
+                  "value": "4.9 / 5",
+                  "label": "Verified Guest Rating"
+                },
+                {
+                  "value": "24 / 7",
+                  "label": "Personal Concierge"
+                }
+              ]
+            },
+            "about": {
+              "id": "about",
+              "eyebrow": "ABOUT LUXERIA",
+              "title": "Relax in Our",
+              "title_highlight": "Hotel & Resort",
+              "badge_icon": "BedDouble",
+              "experience_years": "100+",
+              "experience_text": "LUXURY SUITES & VILLAS",
+              "image": "/img/about-lobby.webp",
+              "image_alt": "Sunlit Luxeria resort lounge overlooking infinity pool and ocean horizon",
+              "paragraphs": [
+                "Welcome to a sanctuary where architectural calm meets timeless hospitality. At Luxeria Hotels & Resorts, every residence is thoughtfully oriented to embrace natural coastal light, ocean breezes, and serene private vistas for an unforgettable stay.",
+                "Whether you arrive for an intimate escape or an extended restorative retreat, our dedicated team anticipates every detail—pairing artisanal culinary journeys and holistic spa rituals with effortless modern convenience throughout your visit."
+              ],
+              "highlights": [
+                {
+                  "icon": "Award",
+                  "title": "Personalized Hospitality"
+                },
+                {
+                  "icon": "Sparkles",
+                  "title": "Curated Sanctuaries"
+                },
+                {
+                  "icon": "Utensils",
+                  "title": "Bespoke Fine Dining"
+                }
+              ]
+            },
+            "services": {
+              "id": "rooms",
+              "eyebrow": "ACCOMMODATIONS",
+              "title": "Rooms &",
+              "title_highlight": "Suites",
+              "subtitle": "Architectural coastal residences crafted with warm timber, organic stone, and serene private terraces.",
+              "price_suffix": "/ NIGHT",
+              "featured_badge": "FEATURED RESIDENCE",
+              "book_cta_text": "RESERVE THIS SUITE",
+              "book_cta_href": "#contact",
+              "view_details_text": "SUITE DETAILS",
+              "included_label": "COMPLIMENTARY PRIVILEGES",
+              "close_modal_aria": "Close suite details",
+              "all_filter_label": "All Residences",
+              "filters": [
+                "All Residences",
+                "Suites",
+                "Private Villas"
+              ],
+              "items": [
+                {
+                  "id": "deluxe-room",
+                  "category": "Suites",
+                  "tag": "OCEAN TERRACE",
+                  "title": "Deluxe Room",
+                  "price": "$280",
+                  "rating": "4.8",
+                  "image": "/img/room-1.webp",
+                  "image_alt": "Deluxe Ocean View Room with private terrace balcony",
+                  "description": "Sunlit coastal sanctuary featuring a private teak balcony, organic linen bedding, and panoramic horizon views from dawn to dusk.",
+                  "perks": [
+                    "Artisanal Morning Breakfast",
+                    "Private Balcony Lounge"
+                  ],
+                  "specs": [
+                    {
+                      "icon": "Maximize2",
+                      "label": "42 sq m"
+                    },
+                    {
+                      "icon": "Users",
+                      "label": "2 Guests"
+                    },
+                    {
+                      "icon": "BedDouble",
+                      "label": "King Bed"
+                    }
+                  ]
+                },
+                {
+                  "id": "executive-suite",
+                  "category": "Suites",
+                  "tag": "LAGOON ACCESS",
+                  "title": "Executive Suite",
+                  "price": "$450",
+                  "rating": "4.9",
+                  "image": "/img/room-2.webp",
+                  "image_alt": "Executive Pool Access Suite surrounded by palm gardens",
+                  "description": "Expansive indoor-outdoor living pavilion opening directly onto tropical palms and tranquil emerald lagoon waters.",
+                  "perks": [
+                    "Direct Lagoon Swim-Up",
+                    "Evening Cocktail Service"
+                  ],
+                  "specs": [
+                    {
+                      "icon": "Maximize2",
+                      "label": "68 sq m"
+                    },
+                    {
+                      "icon": "Users",
+                      "label": "3 Guests"
+                    },
+                    {
+                      "icon": "BedDouble",
+                      "label": "California King"
+                    }
+                  ]
+                },
+                {
+                  "id": "oceanfront-villa",
+                  "category": "Private Villas",
+                  "tag": "INFINITY PLUNGE",
+                  "title": "Oceanfront Villa",
+                  "price": "$690",
+                  "rating": "5.0",
+                  "image": "/img/room-3.webp",
+                  "image_alt": "Private thatched-roof overwater villa with sunset infinity pool",
+                  "description": "Secluded architectural timber villa suspended beside turquoise waters with an infinity plunge pool and sunset sun deck.",
+                  "perks": [
+                    "Private Plunge Infinity Pool",
+                    "Complimentary Chauffeur Transfer"
+                  ],
+                  "specs": [
+                    {
+                      "icon": "Maximize2",
+                      "label": "110 sq m"
+                    },
+                    {
+                      "icon": "Users",
+                      "label": "4 Guests"
+                    },
+                    {
+                      "icon": "Waves",
+                      "label": "Private Pool"
+                    }
+                  ]
+                },
+                {
+                  "id": "presidential-suite",
+                  "category": "Private Villas",
+                  "tag": "SIGNATURE ESTATE",
+                  "title": "Presidential Pool Suite",
+                  "price": "$980",
+                  "rating": "5.0",
+                  "image": "/img/room-4.webp",
+                  "image_alt": "Presidential Suite opening onto panoramic turquoise sea deck",
+                  "description": "Our flagship beachfront residence with wraparound glass walls, suspended overwater hammock deck, and dedicated 24-hour butler.",
+                  "perks": [
+                    "24/7 Personal Butler Host",
+                    "In-Villa Candlelit Dining"
+                  ],
+                  "specs": [
+                    {
+                      "icon": "Maximize2",
+                      "label": "165 sq m"
+                    },
+                    {
+                      "icon": "Users",
+                      "label": "4 Guests"
+                    },
+                    {
+                      "icon": "Crown",
+                      "label": "Butler Service"
+                    }
+                  ]
+                }
+              ]
+            },
+            "why_choose_us": {
+              "id": "why-choose-us",
+              "eyebrow": "WHY CHOOSE LUXERIA",
+              "title": "The Essentials",
+              "title_highlight": "for a Perfect Stay",
+              "subtitle": "Six thoughtful hallmarks of discreet five-star service, designed around unhurried coastal serenity.",
+              "badge_label": "FIVE-STAR DISTINCTION",
+              "highlight_label": "CURATED PRIVILEGE",
+              "primary_image": "/img/essentials-pool.webp",
+              "primary_image_alt": "Sunset resort infinity pool surrounded by lush palm trees",
+              "secondary_image": "/img/essentials-dining.webp",
+              "secondary_image_alt": "Candlelit fine dining table on oceanfront pier at dusk",
+              "items": [
+                {
+                  "icon": "BedDouble",
+                  "title": "Luxury Accommodation",
+                  "description": "Elegantly appointed suites designed with organic stone and warm timber.",
+                  "highlight_note": "Private Terraces & Oceanfront Vistas"
+                },
+                {
+                  "icon": "UtensilsCrossed",
+                  "title": "Fine Wine & Dining",
+                  "description": "Seasonal coastal menus paired with curated global cellar selections.",
+                  "highlight_note": "Sommelier-Curated Tasting Pavilions"
+                },
+                {
+                  "icon": "Wifi",
+                  "title": "Wi-Fi Connectivity",
+                  "description": "High-speed private fiber connectivity across every villa and lounge.",
+                  "highlight_note": "Seamless Encrypted Resort Fiber"
+                },
+                {
+                  "icon": "Sparkles",
+                  "title": "Wellness & Relaxation",
+                  "description": "Bespoke botanical spa rituals, thermal pools, and sunrise yoga decks.",
+                  "highlight_note": "Holistic Botanical Spa Rituals"
+                },
+                {
+                  "icon": "BellRing",
+                  "title": "Concierge Service",
+                  "description": "Dedicated 24/7 personal hosts for yacht charters, tours, and transfers.",
+                  "highlight_note": "24/7 Chauffeur & Private Butler"
+                },
+                {
+                  "icon": "Waves",
+                  "title": "Swimming Pools",
+                  "description": "Heated horizon infinity pools overlooking uninterrupted turquoise waters.",
+                  "highlight_note": "Heated Infinity Horizon Decks"
+                }
+              ]
+            },
+            "testimonials": {
+              "id": "testimonials",
+              "eyebrow": "GUEST TESTIMONIALS",
+              "title": "What Our",
+              "title_highlight": "Guests Say",
+              "autoplay_ms": 4800,
+              "prev_aria": "Previous guest review",
+              "next_aria": "Next guest review",
+              "items": [
+                {
+                  "name": "Emily Carter",
+                  "role": "Oceanfront Villa Guest",
+                  "avatar": "/img/avatar-1.webp",
+                  "rating": 5,
+                  "quote": "A truly exceptional stay! The suites were immaculate, the oceanfront dining was extraordinary, and the concierge warmth made our anniversary unforgettable."
+                },
+                {
+                  "name": "Alexander Vance",
+                  "role": "Presidential Suite Guest",
+                  "avatar": "/img/avatar-2.webp",
+                  "rating": 5,
+                  "quote": "From the private airport arrival to sunset cocktails by the infinity pool, Luxeria delivers quiet sophistication and attention to detail unlike anywhere else."
+                },
+                {
+                  "name": "Isabella Moreau",
+                  "role": "Executive Suite Guest",
+                  "avatar": "/img/avatar-3.webp",
+                  "rating": 5,
+                  "quote": "Waking up to the sea breeze and enjoying breakfast right on our terrace felt like paradise. Every staff member remembered our preferences effortlessly."
+                }
+              ]
+            },
+            "faq": {
+              "id": "faq",
+              "eyebrow": "FREQUENTLY ASKED QUESTIONS",
+              "title": "Have Any",
+              "title_highlight": "Questions?",
+              "subtitle": "Please feel free to explore quick answers before confirming your upcoming retreat.",
+              "image": "/img/faq-suite.webp",
+              "image_alt": "Sunlit corner bedroom suite overlooking coastal cove and terrace",
+              "badge_title": "FAQs",
+              "badge_subtitle": "GUEST GUIDE",
+              "items": [
+                {
+                  "question": "Can I book multiple rooms together?",
+                  "answer": "Yes, our concierge reserves connecting suites and private villa clusters with synchronized airport transfers and dedicated dining tables so family or group stays remain seamless."
+                },
+                {
+                  "question": "What are the check-in and check-out times?",
+                  "answer": "Standard check-in begins at 3:00 PM and check-out is at 12:00 PM. Complimentary early arrival or late departure lounge access is arranged subject to suite availability."
+                },
+                {
+                  "question": "Do you offer airport pickup and drop service?",
+                  "answer": "Yes, private chauffeur-driven luxury transfers are available 24 hours a day. Simply share your flight details with our concierge team when confirming your stay."
+                },
+                {
+                  "question": "Are meals included in the room packages?",
+                  "answer": "All direct suite reservations include complimentary artisanal breakfast for two overlooking the sea, with optional half-board and private pavilion dining upgrades."
+                },
+                {
+                  "question": "Is there complimentary Wi-Fi across the property?",
+                  "answer": "High-speed encrypted Wi-Fi is complimentary throughout every guest suite, beachfront cabana, dining pavilion, and wellness sanctuary."
+                }
+              ]
+            },
+            "contact": {
+              "id": "contact",
+              "eyebrow": "GET IN TOUCH",
+              "title": "Contact",
+              "title_highlight": "Us",
+              "subtitle": "Our hospitality desk is ready to assist with suite bookings, bespoke celebrations, and travel arrangements.",
+              "info": {
+                "address_title": "Our Location",
+                "address": "123 Education Lane, New York, NY 10001",
+                "phone_title": "Call Us",
+                "phone": "+100000000000",
+                "phone_href": "tel:+100000000000",
+                "email_title": "Email Us",
+                "email": "info@xyz.com",
+                "email_href": "mailto:info@xyz.com",
+                "hours_title": "Reception Hours",
+                "hours": "Open 24/7 — Concierge & Check-In"
+              },
+              "form": {
+                "form_title": "Send Us a Message",
+                "form_subtitle": "Share your preferred dates or inquiry and a dedicated host will respond promptly.",
+                "name_placeholder": "Your Name",
+                "email_placeholder": "Your Email",
+                "phone_placeholder": "Phone Number",
+                "message_placeholder": "Your Message",
+                "submit_button": "SEND MESSAGE",
+                "submit_loading": "SENDING INQUIRY...",
+                "error_required": "Please complete your name, email, and message before sending.",
+                "success_title": "Inquiry Received",
+                "success_message": "Thank you for contacting Luxeria Hotels & Resorts. Our concierge host will respond shortly.",
+                "reset_button": "SEND ANOTHER MESSAGE"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
